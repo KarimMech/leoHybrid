@@ -34,3 +34,5 @@ simulations/results/all.csv
 # ---- OS cruft ----
 .DS_Store
 Thumbs.db
+!results-archive/
+simulations/.qtenvrc

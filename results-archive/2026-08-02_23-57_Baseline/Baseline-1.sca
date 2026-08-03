@@ -1,0 +1,4546 @@
+version 3
+run Baseline-1-20260802-23:57:43-6148
+attr configname Baseline
+attr datetime 20260802-23:57:43
+attr datetimef 20260802-235743
+attr experiment Baseline
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network leohybrid.LEOConstellation
+attr processid 6148
+attr repetition 1
+attr replication #1
+attr resultdir results
+attr runnumber 1
+attr seedset 1
+config description "Hybrid GEO + tiles + agent clustering (full system)"
+config extends General
+config repeat 10
+config seed-set 1
+config network leohybrid.LEOConstellation
+config sim-time-limit 3600s
+config cmdenv-express-mode true
+config record-eventlog false
+config **.result-recording-modes default
+config **.vector-recording true
+config output-scalar-file results/Baseline-1.sca
+config output-vector-file results/Baseline-1.vec
+config *.planes 5
+config *.satsPerPlane 20
+config *.numTiles 10
+config **.useTiles true
+config **.sat[*].useAgentClustering true
+config **.sat[*].beaconPeriod 5s
+config **.domCtrl[*].reportInterval 30s
+config **.domCtrl[*].kMeansInterval 300s
+config **.domCtrl[*].kClusters 5
+config *.geo.reassessInterval 60s
+config *.geo.cooldownBase 120s
+config *.geo.delayThreshold 50ms
+config *.geo.lossThreshold 0.015
+
+par LEOConstellation.sat[0] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[0] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[0] useAgentClustering true
+par LEOConstellation.sat[0] isController false
+par LEOConstellation.sat[0] planeIndex 0
+par LEOConstellation.sat[0] satIndexInPlane 0
+scalar LEOConstellation.sat[0] planeIndex 0
+scalar LEOConstellation.sat[0] isControllerAtEnd 1
+scalar LEOConstellation.sat[0] neighborsKnown 0
+scalar LEOConstellation.sat[0] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[0] localLoss:mean 0.002215059193108348
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[0] localLoss:max 0.008989790501721787
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[0] localDelay:mean 0.017307629419814327
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[0] localDelay:max 0.16407377501055634
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[0] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[0] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[0] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[1] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[1] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[1] useAgentClustering true
+par LEOConstellation.sat[1] isController false
+par LEOConstellation.sat[1] planeIndex 0
+par LEOConstellation.sat[1] satIndexInPlane 1
+scalar LEOConstellation.sat[1] planeIndex 0
+scalar LEOConstellation.sat[1] isControllerAtEnd 0
+scalar LEOConstellation.sat[1] neighborsKnown 0
+scalar LEOConstellation.sat[1] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[1] localLoss:mean 0.002165562261839693
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[1] localLoss:max 0.008465378549612653
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[1] localDelay:mean 0.017210174833964944
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[1] localDelay:max 0.23952771319839256
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[1] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[1] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[1] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[2] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[2] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[2] useAgentClustering true
+par LEOConstellation.sat[2] isController false
+par LEOConstellation.sat[2] planeIndex 0
+par LEOConstellation.sat[2] satIndexInPlane 2
+scalar LEOConstellation.sat[2] planeIndex 0
+scalar LEOConstellation.sat[2] isControllerAtEnd 0
+scalar LEOConstellation.sat[2] neighborsKnown 0
+scalar LEOConstellation.sat[2] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[2] localLoss:mean 0.0023004892472014453
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[2] localLoss:max 0.00801076580343562
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[2] localDelay:mean 0.018481723521068014
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[2] localDelay:max 0.3152798879465301
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[2] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[2] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[2] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[3] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[3] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[3] useAgentClustering true
+par LEOConstellation.sat[3] isController false
+par LEOConstellation.sat[3] planeIndex 0
+par LEOConstellation.sat[3] satIndexInPlane 3
+scalar LEOConstellation.sat[3] planeIndex 0
+scalar LEOConstellation.sat[3] isControllerAtEnd 0
+scalar LEOConstellation.sat[3] neighborsKnown 0
+scalar LEOConstellation.sat[3] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[3] localLoss:mean 0.002143280708266137
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[3] localLoss:max 0.008140194935221903
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[3] localDelay:mean 0.01808399741249936
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[3] localDelay:max 0.26205983964050483
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[3] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[3] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[3] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[4] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[4] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[4] useAgentClustering true
+par LEOConstellation.sat[4] isController false
+par LEOConstellation.sat[4] planeIndex 0
+par LEOConstellation.sat[4] satIndexInPlane 4
+scalar LEOConstellation.sat[4] planeIndex 0
+scalar LEOConstellation.sat[4] isControllerAtEnd 1
+scalar LEOConstellation.sat[4] neighborsKnown 0
+scalar LEOConstellation.sat[4] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[4] localLoss:mean 0.002189284961642012
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[4] localLoss:max 0.008131292603379383
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[4] localDelay:mean 0.01843305029958222
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[4] localDelay:max 0.33033854121221223
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[4] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[4] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[4] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[5] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[5] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[5] useAgentClustering true
+par LEOConstellation.sat[5] isController false
+par LEOConstellation.sat[5] planeIndex 0
+par LEOConstellation.sat[5] satIndexInPlane 5
+scalar LEOConstellation.sat[5] planeIndex 0
+scalar LEOConstellation.sat[5] isControllerAtEnd 1
+scalar LEOConstellation.sat[5] neighborsKnown 0
+scalar LEOConstellation.sat[5] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[5] localLoss:mean 0.002258486315819418
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[5] localLoss:max 0.008207435469117995
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[5] localDelay:mean 0.018839602620288762
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[5] localDelay:max 0.35965981599136837
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[5] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[5] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[5] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[6] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[6] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[6] useAgentClustering true
+par LEOConstellation.sat[6] isController false
+par LEOConstellation.sat[6] planeIndex 0
+par LEOConstellation.sat[6] satIndexInPlane 6
+scalar LEOConstellation.sat[6] planeIndex 0
+scalar LEOConstellation.sat[6] isControllerAtEnd 1
+scalar LEOConstellation.sat[6] neighborsKnown 0
+scalar LEOConstellation.sat[6] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[6] localLoss:mean 0.002163940095783896
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[6] localLoss:max 0.008526300051653349
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[6] localDelay:mean 0.016687657719218336
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[6] localDelay:max 0.13569510791869827
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[6] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[6] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[6] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[7] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[7] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[7] useAgentClustering true
+par LEOConstellation.sat[7] isController false
+par LEOConstellation.sat[7] planeIndex 0
+par LEOConstellation.sat[7] satIndexInPlane 7
+scalar LEOConstellation.sat[7] planeIndex 0
+scalar LEOConstellation.sat[7] isControllerAtEnd 0
+scalar LEOConstellation.sat[7] neighborsKnown 0
+scalar LEOConstellation.sat[7] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[7] localLoss:mean 0.00214252340345917
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[7] localLoss:max 0.007917156714151899
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[7] localDelay:mean 0.018237365014148917
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[7] localDelay:max 0.22406124753425957
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[7] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[7] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[7] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[8] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[8] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[8] useAgentClustering true
+par LEOConstellation.sat[8] isController false
+par LEOConstellation.sat[8] planeIndex 0
+par LEOConstellation.sat[8] satIndexInPlane 8
+scalar LEOConstellation.sat[8] planeIndex 0
+scalar LEOConstellation.sat[8] isControllerAtEnd 1
+scalar LEOConstellation.sat[8] neighborsKnown 0
+scalar LEOConstellation.sat[8] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[8] localLoss:mean 0.0022236703451194964
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[8] localLoss:max 0.008430344761362243
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[8] localDelay:mean 0.017200109960936252
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[8] localDelay:max 0.3962187055981846
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[8] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[8] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[8] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[9] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[9] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[9] useAgentClustering true
+par LEOConstellation.sat[9] isController false
+par LEOConstellation.sat[9] planeIndex 0
+par LEOConstellation.sat[9] satIndexInPlane 9
+scalar LEOConstellation.sat[9] planeIndex 0
+scalar LEOConstellation.sat[9] isControllerAtEnd 1
+scalar LEOConstellation.sat[9] neighborsKnown 0
+scalar LEOConstellation.sat[9] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[9] localLoss:mean 0.0021483188020818248
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[9] localLoss:max 0.00793792991639717
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[9] localDelay:mean 0.01672509688349298
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[9] localDelay:max 0.22241869119041874
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[9] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[9] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[9] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[10] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[10] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[10] useAgentClustering true
+par LEOConstellation.sat[10] isController false
+par LEOConstellation.sat[10] planeIndex 0
+par LEOConstellation.sat[10] satIndexInPlane 10
+scalar LEOConstellation.sat[10] planeIndex 0
+scalar LEOConstellation.sat[10] isControllerAtEnd 1
+scalar LEOConstellation.sat[10] neighborsKnown 0
+scalar LEOConstellation.sat[10] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[10] localLoss:mean 0.0020924575345875706
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[10] localLoss:max 0.007944956676325526
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[10] localDelay:mean 0.01650698632909995
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[10] localDelay:max 0.18959382643448963
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[10] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[10] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[10] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[11] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[11] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[11] useAgentClustering true
+par LEOConstellation.sat[11] isController false
+par LEOConstellation.sat[11] planeIndex 0
+par LEOConstellation.sat[11] satIndexInPlane 11
+scalar LEOConstellation.sat[11] planeIndex 0
+scalar LEOConstellation.sat[11] isControllerAtEnd 1
+scalar LEOConstellation.sat[11] neighborsKnown 0
+scalar LEOConstellation.sat[11] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[11] localLoss:mean 0.0021463392174289604
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[11] localLoss:max 0.007639068330972203
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[11] localDelay:mean 0.016644952761714352
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[11] localDelay:max 0.1324674364074355
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[11] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[11] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[11] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[12] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[12] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[12] useAgentClustering true
+par LEOConstellation.sat[12] isController false
+par LEOConstellation.sat[12] planeIndex 0
+par LEOConstellation.sat[12] satIndexInPlane 12
+scalar LEOConstellation.sat[12] planeIndex 0
+scalar LEOConstellation.sat[12] isControllerAtEnd 1
+scalar LEOConstellation.sat[12] neighborsKnown 0
+scalar LEOConstellation.sat[12] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[12] localLoss:mean 0.0021689239815177066
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[12] localLoss:max 0.008505708121906696
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[12] localDelay:mean 0.017822192568988596
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[12] localDelay:max 0.3210182784435492
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[12] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[12] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[12] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[13] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[13] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[13] useAgentClustering true
+par LEOConstellation.sat[13] isController false
+par LEOConstellation.sat[13] planeIndex 0
+par LEOConstellation.sat[13] satIndexInPlane 13
+scalar LEOConstellation.sat[13] planeIndex 0
+scalar LEOConstellation.sat[13] isControllerAtEnd 1
+scalar LEOConstellation.sat[13] neighborsKnown 0
+scalar LEOConstellation.sat[13] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[13] localLoss:mean 0.0021666814548742907
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[13] localLoss:max 0.007138904498935763
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[13] localDelay:mean 0.01779698038303427
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[13] localDelay:max 0.22230705986219526
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[13] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[13] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[13] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[14] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[14] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[14] useAgentClustering true
+par LEOConstellation.sat[14] isController false
+par LEOConstellation.sat[14] planeIndex 0
+par LEOConstellation.sat[14] satIndexInPlane 14
+scalar LEOConstellation.sat[14] planeIndex 0
+scalar LEOConstellation.sat[14] isControllerAtEnd 0
+scalar LEOConstellation.sat[14] neighborsKnown 0
+scalar LEOConstellation.sat[14] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[14] localLoss:mean 0.002138983532379227
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[14] localLoss:max 0.009559933474192633
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[14] localDelay:mean 0.01775208579620537
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[14] localDelay:max 0.226122448846836
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[14] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[14] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[14] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[15] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[15] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[15] useAgentClustering true
+par LEOConstellation.sat[15] isController false
+par LEOConstellation.sat[15] planeIndex 0
+par LEOConstellation.sat[15] satIndexInPlane 15
+scalar LEOConstellation.sat[15] planeIndex 0
+scalar LEOConstellation.sat[15] isControllerAtEnd 0
+scalar LEOConstellation.sat[15] neighborsKnown 0
+scalar LEOConstellation.sat[15] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[15] localLoss:mean 0.0022086594813746905
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[15] localLoss:max 0.008011359098556
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[15] localDelay:mean 0.016660443258432394
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[15] localDelay:max 0.1723695266577592
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[15] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[15] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[15] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[16] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[16] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[16] useAgentClustering true
+par LEOConstellation.sat[16] isController false
+par LEOConstellation.sat[16] planeIndex 0
+par LEOConstellation.sat[16] satIndexInPlane 16
+scalar LEOConstellation.sat[16] planeIndex 0
+scalar LEOConstellation.sat[16] isControllerAtEnd 0
+scalar LEOConstellation.sat[16] neighborsKnown 0
+scalar LEOConstellation.sat[16] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[16] localLoss:mean 0.0020862775956809417
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[16] localLoss:max 0.008312166833771376
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[16] localDelay:mean 0.018076205403593858
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[16] localDelay:max 0.20010454297185415
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[16] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[16] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[16] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[17] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[17] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[17] useAgentClustering true
+par LEOConstellation.sat[17] isController false
+par LEOConstellation.sat[17] planeIndex 0
+par LEOConstellation.sat[17] satIndexInPlane 17
+scalar LEOConstellation.sat[17] planeIndex 0
+scalar LEOConstellation.sat[17] isControllerAtEnd 1
+scalar LEOConstellation.sat[17] neighborsKnown 0
+scalar LEOConstellation.sat[17] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[17] localLoss:mean 0.0022223017669199883
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[17] localLoss:max 0.009327950750380712
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[17] localDelay:mean 0.01830737982862831
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[17] localDelay:max 0.17452910275283506
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[17] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[17] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[17] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[18] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[18] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[18] useAgentClustering true
+par LEOConstellation.sat[18] isController false
+par LEOConstellation.sat[18] planeIndex 0
+par LEOConstellation.sat[18] satIndexInPlane 18
+scalar LEOConstellation.sat[18] planeIndex 0
+scalar LEOConstellation.sat[18] isControllerAtEnd 0
+scalar LEOConstellation.sat[18] neighborsKnown 0
+scalar LEOConstellation.sat[18] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[18] localLoss:mean 0.002246842259507046
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[18] localLoss:max 0.008391885072847449
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[18] localDelay:mean 0.017145159742911583
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[18] localDelay:max 0.18663600560784116
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[18] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[18] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[18] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[19] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[19] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[19] useAgentClustering true
+par LEOConstellation.sat[19] isController false
+par LEOConstellation.sat[19] planeIndex 0
+par LEOConstellation.sat[19] satIndexInPlane 19
+scalar LEOConstellation.sat[19] planeIndex 0
+scalar LEOConstellation.sat[19] isControllerAtEnd 0
+scalar LEOConstellation.sat[19] neighborsKnown 0
+scalar LEOConstellation.sat[19] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[19] localLoss:mean 0.0021414477215141487
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[19] localLoss:max 0.0076461202097323116
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[19] localDelay:mean 0.01659221034635934
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[19] localDelay:max 0.2584295292853511
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[19] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[19] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[19] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[20] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[20] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[20] useAgentClustering true
+par LEOConstellation.sat[20] isController false
+par LEOConstellation.sat[20] planeIndex 1
+par LEOConstellation.sat[20] satIndexInPlane 0
+scalar LEOConstellation.sat[20] planeIndex 1
+scalar LEOConstellation.sat[20] isControllerAtEnd 1
+scalar LEOConstellation.sat[20] neighborsKnown 0
+scalar LEOConstellation.sat[20] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[20] localLoss:mean 0.004022548700745586
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[20] localLoss:max 0.009952177231381226
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[20] localDelay:mean 0.02597147255623747
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[20] localDelay:max 0.1927752573888932
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[20] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[20] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[20] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[21] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[21] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[21] useAgentClustering true
+par LEOConstellation.sat[21] isController false
+par LEOConstellation.sat[21] planeIndex 1
+par LEOConstellation.sat[21] satIndexInPlane 1
+scalar LEOConstellation.sat[21] planeIndex 1
+scalar LEOConstellation.sat[21] isControllerAtEnd 1
+scalar LEOConstellation.sat[21] neighborsKnown 0
+scalar LEOConstellation.sat[21] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[21] localLoss:mean 0.0039802323013356025
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[21] localLoss:max 0.010154056660183314
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[21] localDelay:mean 0.025394678267991813
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[21] localDelay:max 0.20377065868651653
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[21] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[21] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[21] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[22] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[22] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[22] useAgentClustering true
+par LEOConstellation.sat[22] isController false
+par LEOConstellation.sat[22] planeIndex 1
+par LEOConstellation.sat[22] satIndexInPlane 2
+scalar LEOConstellation.sat[22] planeIndex 1
+scalar LEOConstellation.sat[22] isControllerAtEnd 1
+scalar LEOConstellation.sat[22] neighborsKnown 0
+scalar LEOConstellation.sat[22] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[22] localLoss:mean 0.00393846028049535
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[22] localLoss:max 0.010654542107071945
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[22] localDelay:mean 0.025292672448878156
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[22] localDelay:max 0.2030863673337627
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[22] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[22] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[22] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[23] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[23] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[23] useAgentClustering true
+par LEOConstellation.sat[23] isController false
+par LEOConstellation.sat[23] planeIndex 1
+par LEOConstellation.sat[23] satIndexInPlane 3
+scalar LEOConstellation.sat[23] planeIndex 1
+scalar LEOConstellation.sat[23] isControllerAtEnd 1
+scalar LEOConstellation.sat[23] neighborsKnown 0
+scalar LEOConstellation.sat[23] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[23] localLoss:mean 0.00396348969244179
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[23] localLoss:max 0.009171934751199179
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[23] localDelay:mean 0.025557008113322836
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[23] localDelay:max 0.2504489253477528
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[23] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[23] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[23] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[24] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[24] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[24] useAgentClustering true
+par LEOConstellation.sat[24] isController false
+par LEOConstellation.sat[24] planeIndex 1
+par LEOConstellation.sat[24] satIndexInPlane 4
+scalar LEOConstellation.sat[24] planeIndex 1
+scalar LEOConstellation.sat[24] isControllerAtEnd 1
+scalar LEOConstellation.sat[24] neighborsKnown 0
+scalar LEOConstellation.sat[24] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[24] localLoss:mean 0.004035595516577784
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[24] localLoss:max 0.010090322643443578
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[24] localDelay:mean 0.02469261606285246
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[24] localDelay:max 0.172934320098117
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[24] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[24] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[24] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[25] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[25] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[25] useAgentClustering true
+par LEOConstellation.sat[25] isController false
+par LEOConstellation.sat[25] planeIndex 1
+par LEOConstellation.sat[25] satIndexInPlane 5
+scalar LEOConstellation.sat[25] planeIndex 1
+scalar LEOConstellation.sat[25] isControllerAtEnd 1
+scalar LEOConstellation.sat[25] neighborsKnown 0
+scalar LEOConstellation.sat[25] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[25] localLoss:mean 0.004125054285197356
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[25] localLoss:max 0.010371378943631418
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[25] localDelay:mean 0.025115524530079432
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[25] localDelay:max 0.312012555549802
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[25] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[25] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[25] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[26] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[26] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[26] useAgentClustering true
+par LEOConstellation.sat[26] isController false
+par LEOConstellation.sat[26] planeIndex 1
+par LEOConstellation.sat[26] satIndexInPlane 6
+scalar LEOConstellation.sat[26] planeIndex 1
+scalar LEOConstellation.sat[26] isControllerAtEnd 0
+scalar LEOConstellation.sat[26] neighborsKnown 0
+scalar LEOConstellation.sat[26] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[26] localLoss:mean 0.004027914217740379
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[26] localLoss:max 0.010070695255404428
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[26] localDelay:mean 0.025603621408927118
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[26] localDelay:max 0.17719134270210657
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[26] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[26] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[26] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[27] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[27] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[27] useAgentClustering true
+par LEOConstellation.sat[27] isController false
+par LEOConstellation.sat[27] planeIndex 1
+par LEOConstellation.sat[27] satIndexInPlane 7
+scalar LEOConstellation.sat[27] planeIndex 1
+scalar LEOConstellation.sat[27] isControllerAtEnd 0
+scalar LEOConstellation.sat[27] neighborsKnown 0
+scalar LEOConstellation.sat[27] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[27] localLoss:mean 0.003988781903671284
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[27] localLoss:max 0.010910494566271014
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[27] localDelay:mean 0.026174810727481575
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[27] localDelay:max 0.21051624283222933
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[27] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[27] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[27] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[28] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[28] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[28] useAgentClustering true
+par LEOConstellation.sat[28] isController false
+par LEOConstellation.sat[28] planeIndex 1
+par LEOConstellation.sat[28] satIndexInPlane 8
+scalar LEOConstellation.sat[28] planeIndex 1
+scalar LEOConstellation.sat[28] isControllerAtEnd 1
+scalar LEOConstellation.sat[28] neighborsKnown 0
+scalar LEOConstellation.sat[28] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[28] localLoss:mean 0.004080643148181922
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[28] localLoss:max 0.010121908010098813
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[28] localDelay:mean 0.02413628787668409
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[28] localDelay:max 0.16934658310080442
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[28] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[28] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[28] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[29] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[29] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[29] useAgentClustering true
+par LEOConstellation.sat[29] isController false
+par LEOConstellation.sat[29] planeIndex 1
+par LEOConstellation.sat[29] satIndexInPlane 9
+scalar LEOConstellation.sat[29] planeIndex 1
+scalar LEOConstellation.sat[29] isControllerAtEnd 0
+scalar LEOConstellation.sat[29] neighborsKnown 0
+scalar LEOConstellation.sat[29] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[29] localLoss:mean 0.004074924421292435
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[29] localLoss:max 0.010359838261650182
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[29] localDelay:mean 0.02524802524779912
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[29] localDelay:max 0.21835094792540505
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[29] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[29] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[29] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[30] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[30] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[30] useAgentClustering true
+par LEOConstellation.sat[30] isController false
+par LEOConstellation.sat[30] planeIndex 1
+par LEOConstellation.sat[30] satIndexInPlane 10
+scalar LEOConstellation.sat[30] planeIndex 1
+scalar LEOConstellation.sat[30] isControllerAtEnd 0
+scalar LEOConstellation.sat[30] neighborsKnown 0
+scalar LEOConstellation.sat[30] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[30] localLoss:mean 0.004038806769133732
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[30] localLoss:max 0.01125070430567722
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[30] localDelay:mean 0.025694810878457448
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[30] localDelay:max 0.25250506609338
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[30] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[30] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[30] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[31] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[31] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[31] useAgentClustering true
+par LEOConstellation.sat[31] isController false
+par LEOConstellation.sat[31] planeIndex 1
+par LEOConstellation.sat[31] satIndexInPlane 11
+scalar LEOConstellation.sat[31] planeIndex 1
+scalar LEOConstellation.sat[31] isControllerAtEnd 0
+scalar LEOConstellation.sat[31] neighborsKnown 0
+scalar LEOConstellation.sat[31] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[31] localLoss:mean 0.0039131985642679185
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[31] localLoss:max 0.010005732322388237
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[31] localDelay:mean 0.02518982767210083
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[31] localDelay:max 0.22226450351687418
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[31] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[31] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[31] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[32] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[32] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[32] useAgentClustering true
+par LEOConstellation.sat[32] isController false
+par LEOConstellation.sat[32] planeIndex 1
+par LEOConstellation.sat[32] satIndexInPlane 12
+scalar LEOConstellation.sat[32] planeIndex 1
+scalar LEOConstellation.sat[32] isControllerAtEnd 1
+scalar LEOConstellation.sat[32] neighborsKnown 0
+scalar LEOConstellation.sat[32] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[32] localLoss:mean 0.004023152891864686
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[32] localLoss:max 0.010308345390753263
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[32] localDelay:mean 0.024836652427120156
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[32] localDelay:max 0.24152877662065259
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[32] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[32] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[32] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[33] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[33] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[33] useAgentClustering true
+par LEOConstellation.sat[33] isController false
+par LEOConstellation.sat[33] planeIndex 1
+par LEOConstellation.sat[33] satIndexInPlane 13
+scalar LEOConstellation.sat[33] planeIndex 1
+scalar LEOConstellation.sat[33] isControllerAtEnd 1
+scalar LEOConstellation.sat[33] neighborsKnown 0
+scalar LEOConstellation.sat[33] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[33] localLoss:mean 0.004063670870940926
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[33] localLoss:max 0.00953642741331846
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[33] localDelay:mean 0.024372658620459994
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[33] localDelay:max 0.19258435437832674
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[33] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[33] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[33] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[34] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[34] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[34] useAgentClustering true
+par LEOConstellation.sat[34] isController false
+par LEOConstellation.sat[34] planeIndex 1
+par LEOConstellation.sat[34] satIndexInPlane 14
+scalar LEOConstellation.sat[34] planeIndex 1
+scalar LEOConstellation.sat[34] isControllerAtEnd 0
+scalar LEOConstellation.sat[34] neighborsKnown 0
+scalar LEOConstellation.sat[34] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[34] localLoss:mean 0.004130118325387093
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[34] localLoss:max 0.009521985033930631
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[34] localDelay:mean 0.02544612225447871
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[34] localDelay:max 0.2798397433344806
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[34] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[34] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[34] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[35] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[35] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[35] useAgentClustering true
+par LEOConstellation.sat[35] isController false
+par LEOConstellation.sat[35] planeIndex 1
+par LEOConstellation.sat[35] satIndexInPlane 15
+scalar LEOConstellation.sat[35] planeIndex 1
+scalar LEOConstellation.sat[35] isControllerAtEnd 0
+scalar LEOConstellation.sat[35] neighborsKnown 0
+scalar LEOConstellation.sat[35] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[35] localLoss:mean 0.004031029404784901
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[35] localLoss:max 0.010120857915892184
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[35] localDelay:mean 0.02587381619032811
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[35] localDelay:max 0.22357920492940078
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[35] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[35] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[35] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[36] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[36] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[36] useAgentClustering true
+par LEOConstellation.sat[36] isController false
+par LEOConstellation.sat[36] planeIndex 1
+par LEOConstellation.sat[36] satIndexInPlane 16
+scalar LEOConstellation.sat[36] planeIndex 1
+scalar LEOConstellation.sat[36] isControllerAtEnd 1
+scalar LEOConstellation.sat[36] neighborsKnown 0
+scalar LEOConstellation.sat[36] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[36] localLoss:mean 0.004030011900084823
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[36] localLoss:max 0.011864556762442427
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[36] localDelay:mean 0.02469695389966784
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[36] localDelay:max 0.26160483631895726
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[36] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[36] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[36] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[37] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[37] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[37] useAgentClustering true
+par LEOConstellation.sat[37] isController false
+par LEOConstellation.sat[37] planeIndex 1
+par LEOConstellation.sat[37] satIndexInPlane 17
+scalar LEOConstellation.sat[37] planeIndex 1
+scalar LEOConstellation.sat[37] isControllerAtEnd 0
+scalar LEOConstellation.sat[37] neighborsKnown 0
+scalar LEOConstellation.sat[37] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[37] localLoss:mean 0.003976109796612769
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[37] localLoss:max 0.010204819312588188
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[37] localDelay:mean 0.026933366935374868
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[37] localDelay:max 0.2900161483023813
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[37] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[37] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[37] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[38] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[38] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[38] useAgentClustering true
+par LEOConstellation.sat[38] isController false
+par LEOConstellation.sat[38] planeIndex 1
+par LEOConstellation.sat[38] satIndexInPlane 18
+scalar LEOConstellation.sat[38] planeIndex 1
+scalar LEOConstellation.sat[38] isControllerAtEnd 1
+scalar LEOConstellation.sat[38] neighborsKnown 0
+scalar LEOConstellation.sat[38] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[38] localLoss:mean 0.003920839775340896
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[38] localLoss:max 0.01086216459930479
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[38] localDelay:mean 0.025945170916534754
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[38] localDelay:max 0.2755195886244356
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[38] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[38] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[38] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[39] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[39] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[39] useAgentClustering true
+par LEOConstellation.sat[39] isController false
+par LEOConstellation.sat[39] planeIndex 1
+par LEOConstellation.sat[39] satIndexInPlane 19
+scalar LEOConstellation.sat[39] planeIndex 1
+scalar LEOConstellation.sat[39] isControllerAtEnd 1
+scalar LEOConstellation.sat[39] neighborsKnown 0
+scalar LEOConstellation.sat[39] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[39] localLoss:mean 0.004084764826252364
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[39] localLoss:max 0.01190463391037605
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[39] localDelay:mean 0.02662694404731464
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[39] localDelay:max 0.41867705152278334
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[39] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[39] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[39] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[40] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[40] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[40] useAgentClustering true
+par LEOConstellation.sat[40] isController false
+par LEOConstellation.sat[40] planeIndex 2
+par LEOConstellation.sat[40] satIndexInPlane 0
+scalar LEOConstellation.sat[40] planeIndex 2
+scalar LEOConstellation.sat[40] isControllerAtEnd 0
+scalar LEOConstellation.sat[40] neighborsKnown 0
+scalar LEOConstellation.sat[40] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[40] localLoss:mean 0.006016880672387987
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[40] localLoss:max 0.012639652429493758
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[40] localDelay:mean 0.03421505649980959
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[40] localDelay:max 0.2538124004056932
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[40] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[40] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[40] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[41] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[41] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[41] useAgentClustering true
+par LEOConstellation.sat[41] isController false
+par LEOConstellation.sat[41] planeIndex 2
+par LEOConstellation.sat[41] satIndexInPlane 1
+scalar LEOConstellation.sat[41] planeIndex 2
+scalar LEOConstellation.sat[41] isControllerAtEnd 0
+scalar LEOConstellation.sat[41] neighborsKnown 0
+scalar LEOConstellation.sat[41] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[41] localLoss:mean 0.0059617331881996905
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[41] localLoss:max 0.010989933821246486
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[41] localDelay:mean 0.03402737900808184
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[41] localDelay:max 0.22745132513648192
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[41] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[41] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[41] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[42] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[42] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[42] useAgentClustering true
+par LEOConstellation.sat[42] isController false
+par LEOConstellation.sat[42] planeIndex 2
+par LEOConstellation.sat[42] satIndexInPlane 2
+scalar LEOConstellation.sat[42] planeIndex 2
+scalar LEOConstellation.sat[42] isControllerAtEnd 0
+scalar LEOConstellation.sat[42] neighborsKnown 0
+scalar LEOConstellation.sat[42] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[42] localLoss:mean 0.006125903444380842
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[42] localLoss:max 0.012262873281915866
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[42] localDelay:mean 0.0341184067689964
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[42] localDelay:max 0.3469974110659373
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[42] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[42] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[42] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[43] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[43] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[43] useAgentClustering true
+par LEOConstellation.sat[43] isController false
+par LEOConstellation.sat[43] planeIndex 2
+par LEOConstellation.sat[43] satIndexInPlane 3
+scalar LEOConstellation.sat[43] planeIndex 2
+scalar LEOConstellation.sat[43] isControllerAtEnd 0
+scalar LEOConstellation.sat[43] neighborsKnown 0
+scalar LEOConstellation.sat[43] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[43] localLoss:mean 0.006127966879964361
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[43] localLoss:max 0.012254399660121673
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[43] localDelay:mean 0.03338088638786727
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[43] localDelay:max 0.1636314310920421
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[43] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[43] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[43] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[44] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[44] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[44] useAgentClustering true
+par LEOConstellation.sat[44] isController false
+par LEOConstellation.sat[44] planeIndex 2
+par LEOConstellation.sat[44] satIndexInPlane 4
+scalar LEOConstellation.sat[44] planeIndex 2
+scalar LEOConstellation.sat[44] isControllerAtEnd 0
+scalar LEOConstellation.sat[44] neighborsKnown 0
+scalar LEOConstellation.sat[44] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[44] localLoss:mean 0.005982222424213383
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[44] localLoss:max 0.013095243930445297
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[44] localDelay:mean 0.033659944000634864
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[44] localDelay:max 0.18391210565114322
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[44] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[44] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[44] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[45] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[45] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[45] useAgentClustering true
+par LEOConstellation.sat[45] isController false
+par LEOConstellation.sat[45] planeIndex 2
+par LEOConstellation.sat[45] satIndexInPlane 5
+scalar LEOConstellation.sat[45] planeIndex 2
+scalar LEOConstellation.sat[45] isControllerAtEnd 1
+scalar LEOConstellation.sat[45] neighborsKnown 0
+scalar LEOConstellation.sat[45] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[45] localLoss:mean 0.006078040748418133
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[45] localLoss:max 0.011417992915499255
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[45] localDelay:mean 0.03289439737935981
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[45] localDelay:max 0.2105787736514338
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[45] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[45] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[45] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[46] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[46] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[46] useAgentClustering true
+par LEOConstellation.sat[46] isController false
+par LEOConstellation.sat[46] planeIndex 2
+par LEOConstellation.sat[46] satIndexInPlane 6
+scalar LEOConstellation.sat[46] planeIndex 2
+scalar LEOConstellation.sat[46] isControllerAtEnd 0
+scalar LEOConstellation.sat[46] neighborsKnown 0
+scalar LEOConstellation.sat[46] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[46] localLoss:mean 0.00589432267405712
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[46] localLoss:max 0.011294995603827913
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[46] localDelay:mean 0.03308871454240716
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[46] localDelay:max 0.2289619262308442
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[46] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[46] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[46] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[47] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[47] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[47] useAgentClustering true
+par LEOConstellation.sat[47] isController false
+par LEOConstellation.sat[47] planeIndex 2
+par LEOConstellation.sat[47] satIndexInPlane 7
+scalar LEOConstellation.sat[47] planeIndex 2
+scalar LEOConstellation.sat[47] isControllerAtEnd 0
+scalar LEOConstellation.sat[47] neighborsKnown 0
+scalar LEOConstellation.sat[47] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[47] localLoss:mean 0.006108518163830568
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[47] localLoss:max 0.012187663000875964
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[47] localDelay:mean 0.0328930001624801
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[47] localDelay:max 0.2320206534181467
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[47] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[47] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[47] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[48] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[48] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[48] useAgentClustering true
+par LEOConstellation.sat[48] isController false
+par LEOConstellation.sat[48] planeIndex 2
+par LEOConstellation.sat[48] satIndexInPlane 8
+scalar LEOConstellation.sat[48] planeIndex 2
+scalar LEOConstellation.sat[48] isControllerAtEnd 0
+scalar LEOConstellation.sat[48] neighborsKnown 0
+scalar LEOConstellation.sat[48] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[48] localLoss:mean 0.005938413967616972
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[48] localLoss:max 0.01132312427284008
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[48] localDelay:mean 0.03302902998261223
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[48] localDelay:max 0.16862153396272261
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[48] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[48] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[48] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[49] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[49] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[49] useAgentClustering true
+par LEOConstellation.sat[49] isController false
+par LEOConstellation.sat[49] planeIndex 2
+par LEOConstellation.sat[49] satIndexInPlane 9
+scalar LEOConstellation.sat[49] planeIndex 2
+scalar LEOConstellation.sat[49] isControllerAtEnd 0
+scalar LEOConstellation.sat[49] neighborsKnown 0
+scalar LEOConstellation.sat[49] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[49] localLoss:mean 0.005958516511419446
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[49] localLoss:max 0.011767099480211578
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[49] localDelay:mean 0.033801484168677884
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[49] localDelay:max 0.18378906785980553
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[49] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[49] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[49] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[50] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[50] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[50] useAgentClustering true
+par LEOConstellation.sat[50] isController false
+par LEOConstellation.sat[50] planeIndex 2
+par LEOConstellation.sat[50] satIndexInPlane 10
+scalar LEOConstellation.sat[50] planeIndex 2
+scalar LEOConstellation.sat[50] isControllerAtEnd 0
+scalar LEOConstellation.sat[50] neighborsKnown 0
+scalar LEOConstellation.sat[50] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[50] localLoss:mean 0.005927166351817424
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[50] localLoss:max 0.012685325025395077
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[50] localDelay:mean 0.03346627890994142
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[50] localDelay:max 0.22453088644722471
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[50] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[50] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[50] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[51] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[51] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[51] useAgentClustering true
+par LEOConstellation.sat[51] isController false
+par LEOConstellation.sat[51] planeIndex 2
+par LEOConstellation.sat[51] satIndexInPlane 11
+scalar LEOConstellation.sat[51] planeIndex 2
+scalar LEOConstellation.sat[51] isControllerAtEnd 0
+scalar LEOConstellation.sat[51] neighborsKnown 0
+scalar LEOConstellation.sat[51] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[51] localLoss:mean 0.006120320557795439
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[51] localLoss:max 0.013397686613055404
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[51] localDelay:mean 0.03294216433325983
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[51] localDelay:max 0.20247619802600403
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[51] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[51] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[51] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[52] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[52] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[52] useAgentClustering true
+par LEOConstellation.sat[52] isController false
+par LEOConstellation.sat[52] planeIndex 2
+par LEOConstellation.sat[52] satIndexInPlane 12
+scalar LEOConstellation.sat[52] planeIndex 2
+scalar LEOConstellation.sat[52] isControllerAtEnd 1
+scalar LEOConstellation.sat[52] neighborsKnown 0
+scalar LEOConstellation.sat[52] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[52] localLoss:mean 0.006019547620041518
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[52] localLoss:max 0.011701836936599676
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[52] localDelay:mean 0.03424312410234501
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[52] localDelay:max 0.30059229570266344
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[52] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[52] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[52] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[53] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[53] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[53] useAgentClustering true
+par LEOConstellation.sat[53] isController false
+par LEOConstellation.sat[53] planeIndex 2
+par LEOConstellation.sat[53] satIndexInPlane 13
+scalar LEOConstellation.sat[53] planeIndex 2
+scalar LEOConstellation.sat[53] isControllerAtEnd 0
+scalar LEOConstellation.sat[53] neighborsKnown 0
+scalar LEOConstellation.sat[53] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[53] localLoss:mean 0.006126230773302512
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[53] localLoss:max 0.012191449404974096
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[53] localDelay:mean 0.03341595260839002
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[53] localDelay:max 0.2148676248213805
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[53] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[53] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[53] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[54] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[54] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[54] useAgentClustering true
+par LEOConstellation.sat[54] isController false
+par LEOConstellation.sat[54] planeIndex 2
+par LEOConstellation.sat[54] satIndexInPlane 14
+scalar LEOConstellation.sat[54] planeIndex 2
+scalar LEOConstellation.sat[54] isControllerAtEnd 1
+scalar LEOConstellation.sat[54] neighborsKnown 0
+scalar LEOConstellation.sat[54] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[54] localLoss:mean 0.006063555482222638
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[54] localLoss:max 0.012607837493531057
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[54] localDelay:mean 0.03356150136244847
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[54] localDelay:max 0.3126865670271471
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[54] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[54] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[54] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[55] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[55] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[55] useAgentClustering true
+par LEOConstellation.sat[55] isController false
+par LEOConstellation.sat[55] planeIndex 2
+par LEOConstellation.sat[55] satIndexInPlane 15
+scalar LEOConstellation.sat[55] planeIndex 2
+scalar LEOConstellation.sat[55] isControllerAtEnd 0
+scalar LEOConstellation.sat[55] neighborsKnown 0
+scalar LEOConstellation.sat[55] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[55] localLoss:mean 0.0059124255666091535
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[55] localLoss:max 0.011590996836665625
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[55] localDelay:mean 0.03288699854588296
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[55] localDelay:max 0.30158946817645443
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[55] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[55] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[55] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[56] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[56] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[56] useAgentClustering true
+par LEOConstellation.sat[56] isController false
+par LEOConstellation.sat[56] planeIndex 2
+par LEOConstellation.sat[56] satIndexInPlane 16
+scalar LEOConstellation.sat[56] planeIndex 2
+scalar LEOConstellation.sat[56] isControllerAtEnd 1
+scalar LEOConstellation.sat[56] neighborsKnown 0
+scalar LEOConstellation.sat[56] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[56] localLoss:mean 0.005968588446341695
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[56] localLoss:max 0.012384606318705202
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[56] localDelay:mean 0.0340468511843627
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[56] localDelay:max 0.19390584125209284
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[56] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[56] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[56] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[57] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[57] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[57] useAgentClustering true
+par LEOConstellation.sat[57] isController false
+par LEOConstellation.sat[57] planeIndex 2
+par LEOConstellation.sat[57] satIndexInPlane 17
+scalar LEOConstellation.sat[57] planeIndex 2
+scalar LEOConstellation.sat[57] isControllerAtEnd 1
+scalar LEOConstellation.sat[57] neighborsKnown 0
+scalar LEOConstellation.sat[57] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[57] localLoss:mean 0.005941597315946132
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[57] localLoss:max 0.012706442620085367
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[57] localDelay:mean 0.03354565498361144
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[57] localDelay:max 0.18506224007672198
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[57] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[57] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[57] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[58] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[58] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[58] useAgentClustering true
+par LEOConstellation.sat[58] isController false
+par LEOConstellation.sat[58] planeIndex 2
+par LEOConstellation.sat[58] satIndexInPlane 18
+scalar LEOConstellation.sat[58] planeIndex 2
+scalar LEOConstellation.sat[58] isControllerAtEnd 0
+scalar LEOConstellation.sat[58] neighborsKnown 0
+scalar LEOConstellation.sat[58] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[58] localLoss:mean 0.006026403996142171
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[58] localLoss:max 0.013251667675972483
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[58] localDelay:mean 0.03419751636113326
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[58] localDelay:max 0.3465127690800934
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[58] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[58] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[58] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[59] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[59] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[59] useAgentClustering true
+par LEOConstellation.sat[59] isController false
+par LEOConstellation.sat[59] planeIndex 2
+par LEOConstellation.sat[59] satIndexInPlane 19
+scalar LEOConstellation.sat[59] planeIndex 2
+scalar LEOConstellation.sat[59] isControllerAtEnd 1
+scalar LEOConstellation.sat[59] neighborsKnown 0
+scalar LEOConstellation.sat[59] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[59] localLoss:mean 0.005969665077837349
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[59] localLoss:max 0.012369761042559631
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[59] localDelay:mean 0.03408842882949659
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[59] localDelay:max 0.25440089389367104
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[59] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[59] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[59] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[60] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[60] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[60] useAgentClustering true
+par LEOConstellation.sat[60] isController false
+par LEOConstellation.sat[60] planeIndex 3
+par LEOConstellation.sat[60] satIndexInPlane 0
+scalar LEOConstellation.sat[60] planeIndex 3
+scalar LEOConstellation.sat[60] isControllerAtEnd 1
+scalar LEOConstellation.sat[60] neighborsKnown 0
+scalar LEOConstellation.sat[60] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[60] localLoss:mean 0.008077457790909466
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[60] localLoss:max 0.013955552112670749
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[60] localDelay:mean 0.042294369070913086
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[60] localDelay:max 0.3071457042872464
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[60] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[60] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[60] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[61] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[61] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[61] useAgentClustering true
+par LEOConstellation.sat[61] isController false
+par LEOConstellation.sat[61] planeIndex 3
+par LEOConstellation.sat[61] satIndexInPlane 1
+scalar LEOConstellation.sat[61] planeIndex 3
+scalar LEOConstellation.sat[61] isControllerAtEnd 1
+scalar LEOConstellation.sat[61] neighborsKnown 0
+scalar LEOConstellation.sat[61] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[61] localLoss:mean 0.008090470699054072
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[61] localLoss:max 0.01408767044071556
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[61] localDelay:mean 0.04068069339875288
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[61] localDelay:max 0.1877178079497228
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[61] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[61] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[61] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[62] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[62] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[62] useAgentClustering true
+par LEOConstellation.sat[62] isController false
+par LEOConstellation.sat[62] planeIndex 3
+par LEOConstellation.sat[62] satIndexInPlane 2
+scalar LEOConstellation.sat[62] planeIndex 3
+scalar LEOConstellation.sat[62] isControllerAtEnd 1
+scalar LEOConstellation.sat[62] neighborsKnown 0
+scalar LEOConstellation.sat[62] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[62] localLoss:mean 0.008055652195174276
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[62] localLoss:max 0.012892373211812223
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[62] localDelay:mean 0.04110037645609773
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[62] localDelay:max 0.23244542614556063
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[62] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[62] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[62] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[63] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[63] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[63] useAgentClustering true
+par LEOConstellation.sat[63] isController false
+par LEOConstellation.sat[63] planeIndex 3
+par LEOConstellation.sat[63] satIndexInPlane 3
+scalar LEOConstellation.sat[63] planeIndex 3
+scalar LEOConstellation.sat[63] isControllerAtEnd 0
+scalar LEOConstellation.sat[63] neighborsKnown 0
+scalar LEOConstellation.sat[63] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[63] localLoss:mean 0.007944556520083532
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[63] localLoss:max 0.01370241497011533
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[63] localDelay:mean 0.04259019160649167
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[63] localDelay:max 0.19444884846699462
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[63] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[63] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[63] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[64] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[64] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[64] useAgentClustering true
+par LEOConstellation.sat[64] isController false
+par LEOConstellation.sat[64] planeIndex 3
+par LEOConstellation.sat[64] satIndexInPlane 4
+scalar LEOConstellation.sat[64] planeIndex 3
+scalar LEOConstellation.sat[64] isControllerAtEnd 0
+scalar LEOConstellation.sat[64] neighborsKnown 0
+scalar LEOConstellation.sat[64] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[64] localLoss:mean 0.008027741831535555
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[64] localLoss:max 0.013792481651273496
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[64] localDelay:mean 0.04308769890695268
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[64] localDelay:max 0.4870914468222549
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[64] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[64] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[64] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[65] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[65] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[65] useAgentClustering true
+par LEOConstellation.sat[65] isController false
+par LEOConstellation.sat[65] planeIndex 3
+par LEOConstellation.sat[65] satIndexInPlane 5
+scalar LEOConstellation.sat[65] planeIndex 3
+scalar LEOConstellation.sat[65] isControllerAtEnd 1
+scalar LEOConstellation.sat[65] neighborsKnown 0
+scalar LEOConstellation.sat[65] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[65] localLoss:mean 0.007982205723405038
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[65] localLoss:max 0.01358744955694519
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[65] localDelay:mean 0.04092439212201248
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[65] localDelay:max 0.20537878114273322
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[65] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[65] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[65] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[66] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[66] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[66] useAgentClustering true
+par LEOConstellation.sat[66] isController false
+par LEOConstellation.sat[66] planeIndex 3
+par LEOConstellation.sat[66] satIndexInPlane 6
+scalar LEOConstellation.sat[66] planeIndex 3
+scalar LEOConstellation.sat[66] isControllerAtEnd 0
+scalar LEOConstellation.sat[66] neighborsKnown 0
+scalar LEOConstellation.sat[66] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[66] localLoss:mean 0.008019524348090914
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[66] localLoss:max 0.014455544025544451
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[66] localDelay:mean 0.04127819381469619
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[66] localDelay:max 0.3049013242306683
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[66] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[66] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[66] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[67] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[67] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[67] useAgentClustering true
+par LEOConstellation.sat[67] isController false
+par LEOConstellation.sat[67] planeIndex 3
+par LEOConstellation.sat[67] satIndexInPlane 7
+scalar LEOConstellation.sat[67] planeIndex 3
+scalar LEOConstellation.sat[67] isControllerAtEnd 0
+scalar LEOConstellation.sat[67] neighborsKnown 0
+scalar LEOConstellation.sat[67] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[67] localLoss:mean 0.008008849911237216
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[67] localLoss:max 0.015228840143283425
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[67] localDelay:mean 0.042004122564157385
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[67] localDelay:max 0.2641460325875079
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[67] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[67] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[67] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[68] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[68] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[68] useAgentClustering true
+par LEOConstellation.sat[68] isController false
+par LEOConstellation.sat[68] planeIndex 3
+par LEOConstellation.sat[68] satIndexInPlane 8
+scalar LEOConstellation.sat[68] planeIndex 3
+scalar LEOConstellation.sat[68] isControllerAtEnd 0
+scalar LEOConstellation.sat[68] neighborsKnown 0
+scalar LEOConstellation.sat[68] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[68] localLoss:mean 0.008027382836758537
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[68] localLoss:max 0.015019991712923375
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[68] localDelay:mean 0.04077533420926818
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[68] localDelay:max 0.1724283704372353
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[68] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[68] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[68] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[69] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[69] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[69] useAgentClustering true
+par LEOConstellation.sat[69] isController false
+par LEOConstellation.sat[69] planeIndex 3
+par LEOConstellation.sat[69] satIndexInPlane 9
+scalar LEOConstellation.sat[69] planeIndex 3
+scalar LEOConstellation.sat[69] isControllerAtEnd 0
+scalar LEOConstellation.sat[69] neighborsKnown 0
+scalar LEOConstellation.sat[69] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[69] localLoss:mean 0.007807646238550631
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[69] localLoss:max 0.013825347468256711
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[69] localDelay:mean 0.04227439419502831
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[69] localDelay:max 0.304840410709184
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[69] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[69] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[69] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[70] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[70] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[70] useAgentClustering true
+par LEOConstellation.sat[70] isController false
+par LEOConstellation.sat[70] planeIndex 3
+par LEOConstellation.sat[70] satIndexInPlane 10
+scalar LEOConstellation.sat[70] planeIndex 3
+scalar LEOConstellation.sat[70] isControllerAtEnd 1
+scalar LEOConstellation.sat[70] neighborsKnown 0
+scalar LEOConstellation.sat[70] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[70] localLoss:mean 0.007986158316420099
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[70] localLoss:max 0.01506224535237944
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[70] localDelay:mean 0.040770018788457006
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[70] localDelay:max 0.2385864075756729
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[70] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[70] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[70] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[71] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[71] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[71] useAgentClustering true
+par LEOConstellation.sat[71] isController false
+par LEOConstellation.sat[71] planeIndex 3
+par LEOConstellation.sat[71] satIndexInPlane 11
+scalar LEOConstellation.sat[71] planeIndex 3
+scalar LEOConstellation.sat[71] isControllerAtEnd 1
+scalar LEOConstellation.sat[71] neighborsKnown 0
+scalar LEOConstellation.sat[71] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[71] localLoss:mean 0.00790545632797452
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[71] localLoss:max 0.01343019392877848
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[71] localDelay:mean 0.04062911946984046
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[71] localDelay:max 0.21649321675477134
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[71] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[71] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[71] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[72] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[72] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[72] useAgentClustering true
+par LEOConstellation.sat[72] isController false
+par LEOConstellation.sat[72] planeIndex 3
+par LEOConstellation.sat[72] satIndexInPlane 12
+scalar LEOConstellation.sat[72] planeIndex 3
+scalar LEOConstellation.sat[72] isControllerAtEnd 0
+scalar LEOConstellation.sat[72] neighborsKnown 0
+scalar LEOConstellation.sat[72] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[72] localLoss:mean 0.008078664195360918
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[72] localLoss:max 0.013351267405214143
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[72] localDelay:mean 0.042468078316241505
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[72] localDelay:max 0.3448293630157119
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[72] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[72] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[72] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[73] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[73] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[73] useAgentClustering true
+par LEOConstellation.sat[73] isController false
+par LEOConstellation.sat[73] planeIndex 3
+par LEOConstellation.sat[73] satIndexInPlane 13
+scalar LEOConstellation.sat[73] planeIndex 3
+scalar LEOConstellation.sat[73] isControllerAtEnd 0
+scalar LEOConstellation.sat[73] neighborsKnown 0
+scalar LEOConstellation.sat[73] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[73] localLoss:mean 0.008104123278871377
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[73] localLoss:max 0.014003183733389438
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[73] localDelay:mean 0.04105343517390867
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[73] localDelay:max 0.2713407106858935
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[73] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[73] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[73] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[74] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[74] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[74] useAgentClustering true
+par LEOConstellation.sat[74] isController false
+par LEOConstellation.sat[74] planeIndex 3
+par LEOConstellation.sat[74] satIndexInPlane 14
+scalar LEOConstellation.sat[74] planeIndex 3
+scalar LEOConstellation.sat[74] isControllerAtEnd 0
+scalar LEOConstellation.sat[74] neighborsKnown 0
+scalar LEOConstellation.sat[74] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[74] localLoss:mean 0.008076201966041911
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[74] localLoss:max 0.013637191367385282
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[74] localDelay:mean 0.041179656141302846
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[74] localDelay:max 0.204473462820424
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[74] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[74] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[74] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[75] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[75] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[75] useAgentClustering true
+par LEOConstellation.sat[75] isController false
+par LEOConstellation.sat[75] planeIndex 3
+par LEOConstellation.sat[75] satIndexInPlane 15
+scalar LEOConstellation.sat[75] planeIndex 3
+scalar LEOConstellation.sat[75] isControllerAtEnd 0
+scalar LEOConstellation.sat[75] neighborsKnown 0
+scalar LEOConstellation.sat[75] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[75] localLoss:mean 0.007999209928316042
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[75] localLoss:max 0.013934939391781705
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[75] localDelay:mean 0.04136250177754903
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[75] localDelay:max 0.27894734747276345
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[75] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[75] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[75] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[76] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[76] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[76] useAgentClustering true
+par LEOConstellation.sat[76] isController false
+par LEOConstellation.sat[76] planeIndex 3
+par LEOConstellation.sat[76] satIndexInPlane 16
+scalar LEOConstellation.sat[76] planeIndex 3
+scalar LEOConstellation.sat[76] isControllerAtEnd 1
+scalar LEOConstellation.sat[76] neighborsKnown 0
+scalar LEOConstellation.sat[76] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[76] localLoss:mean 0.008167997723001754
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[76] localLoss:max 0.013732563540439483
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[76] localDelay:mean 0.0419382680164189
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[76] localDelay:max 0.2849057930341611
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[76] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[76] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[76] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[77] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[77] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[77] useAgentClustering true
+par LEOConstellation.sat[77] isController false
+par LEOConstellation.sat[77] planeIndex 3
+par LEOConstellation.sat[77] satIndexInPlane 17
+scalar LEOConstellation.sat[77] planeIndex 3
+scalar LEOConstellation.sat[77] isControllerAtEnd 1
+scalar LEOConstellation.sat[77] neighborsKnown 0
+scalar LEOConstellation.sat[77] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[77] localLoss:mean 0.00798242352096818
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[77] localLoss:max 0.014468729087035472
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[77] localDelay:mean 0.0414789050735562
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[77] localDelay:max 0.2672073727360217
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[77] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[77] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[77] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[78] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[78] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[78] useAgentClustering true
+par LEOConstellation.sat[78] isController false
+par LEOConstellation.sat[78] planeIndex 3
+par LEOConstellation.sat[78] satIndexInPlane 18
+scalar LEOConstellation.sat[78] planeIndex 3
+scalar LEOConstellation.sat[78] isControllerAtEnd 0
+scalar LEOConstellation.sat[78] neighborsKnown 0
+scalar LEOConstellation.sat[78] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[78] localLoss:mean 0.007927060935657138
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[78] localLoss:max 0.01760838941289218
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[78] localDelay:mean 0.04185247884025952
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[78] localDelay:max 0.20639127357062523
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[78] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[78] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[78] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[79] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[79] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[79] useAgentClustering true
+par LEOConstellation.sat[79] isController false
+par LEOConstellation.sat[79] planeIndex 3
+par LEOConstellation.sat[79] satIndexInPlane 19
+scalar LEOConstellation.sat[79] planeIndex 3
+scalar LEOConstellation.sat[79] isControllerAtEnd 0
+scalar LEOConstellation.sat[79] neighborsKnown 0
+scalar LEOConstellation.sat[79] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[79] localLoss:mean 0.008045444213606248
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[79] localLoss:max 0.013924246383862245
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[79] localDelay:mean 0.042054183647708535
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[79] localDelay:max 0.19240984722131965
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[79] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[79] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[79] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[80] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[80] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[80] useAgentClustering true
+par LEOConstellation.sat[80] isController false
+par LEOConstellation.sat[80] planeIndex 4
+par LEOConstellation.sat[80] satIndexInPlane 0
+scalar LEOConstellation.sat[80] planeIndex 4
+scalar LEOConstellation.sat[80] isControllerAtEnd 0
+scalar LEOConstellation.sat[80] neighborsKnown 0
+scalar LEOConstellation.sat[80] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[80] localLoss:mean 0.009937779330601288
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[80] localLoss:max 0.017235251412133744
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[80] localDelay:mean 0.05036073125316503
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[80] localDelay:max 0.3314361929915358
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[80] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[80] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[80] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[81] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[81] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[81] useAgentClustering true
+par LEOConstellation.sat[81] isController false
+par LEOConstellation.sat[81] planeIndex 4
+par LEOConstellation.sat[81] satIndexInPlane 1
+scalar LEOConstellation.sat[81] planeIndex 4
+scalar LEOConstellation.sat[81] isControllerAtEnd 0
+scalar LEOConstellation.sat[81] neighborsKnown 0
+scalar LEOConstellation.sat[81] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[81] localLoss:mean 0.010083657350898511
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[81] localLoss:max 0.016760515167286157
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[81] localDelay:mean 0.04904485457542667
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[81] localDelay:max 0.23793130390929526
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[81] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[81] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[81] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[82] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[82] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[82] useAgentClustering true
+par LEOConstellation.sat[82] isController false
+par LEOConstellation.sat[82] planeIndex 4
+par LEOConstellation.sat[82] satIndexInPlane 2
+scalar LEOConstellation.sat[82] planeIndex 4
+scalar LEOConstellation.sat[82] isControllerAtEnd 0
+scalar LEOConstellation.sat[82] neighborsKnown 0
+scalar LEOConstellation.sat[82] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[82] localLoss:mean 0.009986735466082084
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[82] localLoss:max 0.01557022743387878
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[82] localDelay:mean 0.050136731656607404
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[82] localDelay:max 0.3445725220287693
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[82] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[82] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[82] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[83] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[83] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[83] useAgentClustering true
+par LEOConstellation.sat[83] isController false
+par LEOConstellation.sat[83] planeIndex 4
+par LEOConstellation.sat[83] satIndexInPlane 3
+scalar LEOConstellation.sat[83] planeIndex 4
+scalar LEOConstellation.sat[83] isControllerAtEnd 1
+scalar LEOConstellation.sat[83] neighborsKnown 0
+scalar LEOConstellation.sat[83] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[83] localLoss:mean 0.010065366729382965
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[83] localLoss:max 0.01530758339791333
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[83] localDelay:mean 0.049661378550043773
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[83] localDelay:max 0.1801543466213015
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[83] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[83] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[83] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[84] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[84] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[84] useAgentClustering true
+par LEOConstellation.sat[84] isController false
+par LEOConstellation.sat[84] planeIndex 4
+par LEOConstellation.sat[84] satIndexInPlane 4
+scalar LEOConstellation.sat[84] planeIndex 4
+scalar LEOConstellation.sat[84] isControllerAtEnd 1
+scalar LEOConstellation.sat[84] neighborsKnown 0
+scalar LEOConstellation.sat[84] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[84] localLoss:mean 0.009967783823282329
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[84] localLoss:max 0.015785212009307287
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[84] localDelay:mean 0.04959940607253427
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[84] localDelay:max 0.3740108585873324
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[84] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[84] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[84] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[85] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[85] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[85] useAgentClustering true
+par LEOConstellation.sat[85] isController false
+par LEOConstellation.sat[85] planeIndex 4
+par LEOConstellation.sat[85] satIndexInPlane 5
+scalar LEOConstellation.sat[85] planeIndex 4
+scalar LEOConstellation.sat[85] isControllerAtEnd 1
+scalar LEOConstellation.sat[85] neighborsKnown 0
+scalar LEOConstellation.sat[85] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[85] localLoss:mean 0.009921505257610128
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[85] localLoss:max 0.016122611482494737
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[85] localDelay:mean 0.04859632130394039
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[85] localDelay:max 0.1943496673715562
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[85] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[85] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[85] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[86] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[86] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[86] useAgentClustering true
+par LEOConstellation.sat[86] isController false
+par LEOConstellation.sat[86] planeIndex 4
+par LEOConstellation.sat[86] satIndexInPlane 6
+scalar LEOConstellation.sat[86] planeIndex 4
+scalar LEOConstellation.sat[86] isControllerAtEnd 0
+scalar LEOConstellation.sat[86] neighborsKnown 0
+scalar LEOConstellation.sat[86] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[86] localLoss:mean 0.010007765474840174
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[86] localLoss:max 0.017626714831721325
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[86] localDelay:mean 0.04926968879584669
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[86] localDelay:max 0.1697731191129333
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[86] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[86] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[86] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[87] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[87] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[87] useAgentClustering true
+par LEOConstellation.sat[87] isController false
+par LEOConstellation.sat[87] planeIndex 4
+par LEOConstellation.sat[87] satIndexInPlane 7
+scalar LEOConstellation.sat[87] planeIndex 4
+scalar LEOConstellation.sat[87] isControllerAtEnd 1
+scalar LEOConstellation.sat[87] neighborsKnown 0
+scalar LEOConstellation.sat[87] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[87] localLoss:mean 0.009964006188193859
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[87] localLoss:max 0.015641771274386655
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[87] localDelay:mean 0.04889499139531541
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[87] localDelay:max 0.2183253612390094
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[87] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[87] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[87] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[88] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[88] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[88] useAgentClustering true
+par LEOConstellation.sat[88] isController false
+par LEOConstellation.sat[88] planeIndex 4
+par LEOConstellation.sat[88] satIndexInPlane 8
+scalar LEOConstellation.sat[88] planeIndex 4
+scalar LEOConstellation.sat[88] isControllerAtEnd 1
+scalar LEOConstellation.sat[88] neighborsKnown 0
+scalar LEOConstellation.sat[88] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[88] localLoss:mean 0.00997948089130703
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[88] localLoss:max 0.015224903608574985
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[88] localDelay:mean 0.05026793794958542
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[88] localDelay:max 0.2531817053833592
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[88] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[88] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[88] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[89] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[89] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[89] useAgentClustering true
+par LEOConstellation.sat[89] isController false
+par LEOConstellation.sat[89] planeIndex 4
+par LEOConstellation.sat[89] satIndexInPlane 9
+scalar LEOConstellation.sat[89] planeIndex 4
+scalar LEOConstellation.sat[89] isControllerAtEnd 1
+scalar LEOConstellation.sat[89] neighborsKnown 0
+scalar LEOConstellation.sat[89] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[89] localLoss:mean 0.009899689119981703
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[89] localLoss:max 0.015542786042529136
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[89] localDelay:mean 0.050300004712155406
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[89] localDelay:max 0.23642910010373297
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[89] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[89] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[89] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[90] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[90] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[90] useAgentClustering true
+par LEOConstellation.sat[90] isController false
+par LEOConstellation.sat[90] planeIndex 4
+par LEOConstellation.sat[90] satIndexInPlane 10
+scalar LEOConstellation.sat[90] planeIndex 4
+scalar LEOConstellation.sat[90] isControllerAtEnd 0
+scalar LEOConstellation.sat[90] neighborsKnown 0
+scalar LEOConstellation.sat[90] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[90] localLoss:mean 0.010117459719129255
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[90] localLoss:max 0.015913357276775505
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[90] localDelay:mean 0.04932935402756599
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[90] localDelay:max 0.177031747057933
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[90] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[90] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[90] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[91] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[91] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[91] useAgentClustering true
+par LEOConstellation.sat[91] isController false
+par LEOConstellation.sat[91] planeIndex 4
+par LEOConstellation.sat[91] satIndexInPlane 11
+scalar LEOConstellation.sat[91] planeIndex 4
+scalar LEOConstellation.sat[91] isControllerAtEnd 1
+scalar LEOConstellation.sat[91] neighborsKnown 0
+scalar LEOConstellation.sat[91] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[91] localLoss:mean 0.010089660285500042
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[91] localLoss:max 0.016445148243295005
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[91] localDelay:mean 0.04947547421229927
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[91] localDelay:max 0.2920725795377129
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[91] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[91] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[91] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[92] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[92] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[92] useAgentClustering true
+par LEOConstellation.sat[92] isController false
+par LEOConstellation.sat[92] planeIndex 4
+par LEOConstellation.sat[92] satIndexInPlane 12
+scalar LEOConstellation.sat[92] planeIndex 4
+scalar LEOConstellation.sat[92] isControllerAtEnd 0
+scalar LEOConstellation.sat[92] neighborsKnown 0
+scalar LEOConstellation.sat[92] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[92] localLoss:mean 0.009879596801089336
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[92] localLoss:max 0.015239474278074955
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[92] localDelay:mean 0.049127377505000555
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[92] localDelay:max 0.22617701184636224
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[92] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[92] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[92] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[93] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[93] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[93] useAgentClustering true
+par LEOConstellation.sat[93] isController false
+par LEOConstellation.sat[93] planeIndex 4
+par LEOConstellation.sat[93] satIndexInPlane 13
+scalar LEOConstellation.sat[93] planeIndex 4
+scalar LEOConstellation.sat[93] isControllerAtEnd 1
+scalar LEOConstellation.sat[93] neighborsKnown 0
+scalar LEOConstellation.sat[93] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[93] localLoss:mean 0.00992763242990348
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[93] localLoss:max 0.016665299842816467
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[93] localDelay:mean 0.05027092400003033
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[93] localDelay:max 0.20179778627891992
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[93] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[93] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[93] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[94] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[94] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[94] useAgentClustering true
+par LEOConstellation.sat[94] isController false
+par LEOConstellation.sat[94] planeIndex 4
+par LEOConstellation.sat[94] satIndexInPlane 14
+scalar LEOConstellation.sat[94] planeIndex 4
+scalar LEOConstellation.sat[94] isControllerAtEnd 1
+scalar LEOConstellation.sat[94] neighborsKnown 0
+scalar LEOConstellation.sat[94] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[94] localLoss:mean 0.00994468024580634
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[94] localLoss:max 0.015698842347563538
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[94] localDelay:mean 0.04918035434753068
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[94] localDelay:max 0.20009076765012787
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[94] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[94] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[94] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[95] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[95] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[95] useAgentClustering true
+par LEOConstellation.sat[95] isController false
+par LEOConstellation.sat[95] planeIndex 4
+par LEOConstellation.sat[95] satIndexInPlane 15
+scalar LEOConstellation.sat[95] planeIndex 4
+scalar LEOConstellation.sat[95] isControllerAtEnd 0
+scalar LEOConstellation.sat[95] neighborsKnown 0
+scalar LEOConstellation.sat[95] becameController:count 0
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[95] localLoss:mean 0.009954869754792081
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[95] localLoss:max 0.016158858945504832
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[95] localDelay:mean 0.04957575860932372
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[95] localDelay:max 0.3226105816697199
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[95] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[95] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[95] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[96] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[96] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[96] useAgentClustering true
+par LEOConstellation.sat[96] isController false
+par LEOConstellation.sat[96] planeIndex 4
+par LEOConstellation.sat[96] satIndexInPlane 16
+scalar LEOConstellation.sat[96] planeIndex 4
+scalar LEOConstellation.sat[96] isControllerAtEnd 1
+scalar LEOConstellation.sat[96] neighborsKnown 0
+scalar LEOConstellation.sat[96] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[96] localLoss:mean 0.009996739357351469
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[96] localLoss:max 0.015494955709367618
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[96] localDelay:mean 0.048506337903604535
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[96] localDelay:max 0.23578129763290717
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[96] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[96] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[96] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[97] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[97] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[97] useAgentClustering true
+par LEOConstellation.sat[97] isController false
+par LEOConstellation.sat[97] planeIndex 4
+par LEOConstellation.sat[97] satIndexInPlane 17
+scalar LEOConstellation.sat[97] planeIndex 4
+scalar LEOConstellation.sat[97] isControllerAtEnd 1
+scalar LEOConstellation.sat[97] neighborsKnown 0
+scalar LEOConstellation.sat[97] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[97] localLoss:mean 0.010072595788614806
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[97] localLoss:max 0.016931179327592066
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[97] localDelay:mean 0.04957455040193058
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[97] localDelay:max 0.2364143729589408
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[97] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[97] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[97] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[98] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[98] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[98] useAgentClustering true
+par LEOConstellation.sat[98] isController false
+par LEOConstellation.sat[98] planeIndex 4
+par LEOConstellation.sat[98] satIndexInPlane 18
+scalar LEOConstellation.sat[98] planeIndex 4
+scalar LEOConstellation.sat[98] isControllerAtEnd 1
+scalar LEOConstellation.sat[98] neighborsKnown 0
+scalar LEOConstellation.sat[98] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[98] localLoss:mean 0.010027098440915132
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[98] localLoss:max 0.01629608343137016
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[98] localDelay:mean 0.049438838811903946
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[98] localDelay:max 0.25684962886516144
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[98] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[98] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[98] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.sat[99] typename "\"leohybrid.AgentSat\""
+par LEOConstellation.sat[99] beaconPeriod 5s
+attr unit s
+par LEOConstellation.sat[99] useAgentClustering true
+par LEOConstellation.sat[99] isController false
+par LEOConstellation.sat[99] planeIndex 4
+par LEOConstellation.sat[99] satIndexInPlane 19
+scalar LEOConstellation.sat[99] planeIndex 4
+scalar LEOConstellation.sat[99] isControllerAtEnd 1
+scalar LEOConstellation.sat[99] neighborsKnown 0
+scalar LEOConstellation.sat[99] becameController:count 1
+attr recordingmode count
+attr title "promoted to controller, count"
+scalar LEOConstellation.sat[99] localLoss:mean 0.009875252047224477
+attr recordingmode mean
+attr title "measured packet loss, mean"
+scalar LEOConstellation.sat[99] localLoss:max 0.01684608814511957
+attr recordingmode max
+attr title "measured packet loss, max"
+scalar LEOConstellation.sat[99] localDelay:mean 0.048354799969622074
+attr interpolationmode linear
+attr recordingmode mean
+attr title "measured control-plane delay, mean"
+attr unit s
+scalar LEOConstellation.sat[99] localDelay:max 0.2706917881297341
+attr interpolationmode linear
+attr recordingmode max
+attr title "measured control-plane delay, max"
+attr unit s
+scalar LEOConstellation.sat[99] headChanged:count 1
+attr interpolationmode none
+attr recordingmode count
+attr title "cluster-head changes, count"
+scalar LEOConstellation.sat[99] metricsSent:count 720
+attr recordingmode count
+attr title "metric reports sent, count"
+scalar LEOConstellation.sat[99] beaconSent:count 720
+attr recordingmode count
+attr title "beacons sent, count"
+par LEOConstellation.domCtrl[0] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[0] tileId 0
+par LEOConstellation.domCtrl[0] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[0] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[0] kClusters 5
+par LEOConstellation.domCtrl[0] useTiles true
+scalar LEOConstellation.domCtrl[0] tileId 0
+scalar LEOConstellation.domCtrl[0] satsAttached 10
+scalar LEOConstellation.domCtrl[0] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[0] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[0] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[0] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[0] domainQueueLen:mean 2.4812585578494084
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[0] domainQueueLen:max 2.9032624428121685
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[0] domainAvgLoss:mean 0.006043177437884076
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[0] domainAvgLoss:max 0.006656555306680713
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[0] domainAvgDelay:mean 0.033591670773346134
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[0] domainAvgDelay:max 0.040073578760299135
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[0] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[1] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[1] tileId 1
+par LEOConstellation.domCtrl[1] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[1] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[1] kClusters 5
+par LEOConstellation.domCtrl[1] useTiles true
+scalar LEOConstellation.domCtrl[1] tileId 1
+scalar LEOConstellation.domCtrl[1] satsAttached 10
+scalar LEOConstellation.domCtrl[1] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[1] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[1] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[1] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[1] domainQueueLen:mean 2.5062030803672517
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[1] domainQueueLen:max 2.8986969880061224
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[1] domainAvgLoss:mean 0.006045663075429445
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[1] domainAvgLoss:max 0.006605509818669568
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[1] domainAvgDelay:mean 0.033123931853343294
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[1] domainAvgDelay:max 0.04068718596347843
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[1] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[2] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[2] tileId 2
+par LEOConstellation.domCtrl[2] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[2] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[2] kClusters 5
+par LEOConstellation.domCtrl[2] useTiles true
+scalar LEOConstellation.domCtrl[2] tileId 2
+scalar LEOConstellation.domCtrl[2] satsAttached 10
+scalar LEOConstellation.domCtrl[2] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[2] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[2] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[2] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[2] domainQueueLen:mean 2.474055757966966
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[2] domainQueueLen:max 2.9051833926544837
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[2] domainAvgLoss:mean 0.006057712612320816
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[2] domainAvgLoss:max 0.006695724964510109
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[2] domainAvgDelay:mean 0.03376273357713435
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[2] domainAvgDelay:max 0.040781744758017345
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[2] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[3] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[3] tileId 3
+par LEOConstellation.domCtrl[3] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[3] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[3] kClusters 5
+par LEOConstellation.domCtrl[3] useTiles true
+scalar LEOConstellation.domCtrl[3] tileId 3
+scalar LEOConstellation.domCtrl[3] satsAttached 10
+scalar LEOConstellation.domCtrl[3] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[3] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[3] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[3] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[3] domainQueueLen:mean 2.520383565976388
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[3] domainQueueLen:max 3.0220121911455258
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[3] domainAvgLoss:mean 0.0060632999338031375
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[3] domainAvgLoss:max 0.006660770037060784
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[3] domainAvgDelay:mean 0.03361834128560482
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[3] domainAvgDelay:max 0.04218767872856403
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[3] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[4] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[4] tileId 4
+par LEOConstellation.domCtrl[4] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[4] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[4] kClusters 5
+par LEOConstellation.domCtrl[4] useTiles true
+scalar LEOConstellation.domCtrl[4] tileId 4
+scalar LEOConstellation.domCtrl[4] satsAttached 10
+scalar LEOConstellation.domCtrl[4] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[4] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[4] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[4] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[4] domainQueueLen:mean 2.5130540074821
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[4] domainQueueLen:max 2.989707487732327
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[4] domainAvgLoss:mean 0.006055616810908827
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[4] domainAvgLoss:max 0.006862509677817987
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[4] domainAvgDelay:mean 0.03365924352445226
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[4] domainAvgDelay:max 0.04475616760940722
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[4] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[5] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[5] tileId 5
+par LEOConstellation.domCtrl[5] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[5] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[5] kClusters 5
+par LEOConstellation.domCtrl[5] useTiles true
+scalar LEOConstellation.domCtrl[5] tileId 5
+scalar LEOConstellation.domCtrl[5] satsAttached 10
+scalar LEOConstellation.domCtrl[5] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[5] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[5] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[5] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[5] domainQueueLen:mean 2.4758293683739288
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[5] domainQueueLen:max 2.854915446252562
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[5] domainAvgLoss:mean 0.006047148646632694
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[5] domainAvgLoss:max 0.006612680092172108
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[5] domainAvgDelay:mean 0.033272975633719705
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[5] domainAvgDelay:max 0.04224846217324331
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[5] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[6] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[6] tileId 6
+par LEOConstellation.domCtrl[6] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[6] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[6] kClusters 5
+par LEOConstellation.domCtrl[6] useTiles true
+scalar LEOConstellation.domCtrl[6] tileId 6
+scalar LEOConstellation.domCtrl[6] satsAttached 10
+scalar LEOConstellation.domCtrl[6] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[6] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[6] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[6] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[6] domainQueueLen:mean 2.490271300694763
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[6] domainQueueLen:max 3.0304828915201747
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[6] domainAvgLoss:mean 0.006036308183297316
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[6] domainAvgLoss:max 0.006621962761695341
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[6] domainAvgDelay:mean 0.033319249268874335
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[6] domainAvgDelay:max 0.0398153273972296
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[6] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[7] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[7] tileId 7
+par LEOConstellation.domCtrl[7] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[7] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[7] kClusters 5
+par LEOConstellation.domCtrl[7] useTiles true
+scalar LEOConstellation.domCtrl[7] tileId 7
+scalar LEOConstellation.domCtrl[7] satsAttached 10
+scalar LEOConstellation.domCtrl[7] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[7] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[7] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[7] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[7] domainQueueLen:mean 2.5058002331549587
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[7] domainQueueLen:max 2.948038353060838
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[7] domainAvgLoss:mean 0.0060407707759453965
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[7] domainAvgLoss:max 0.006617474377771562
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[7] domainAvgDelay:mean 0.033804414708668476
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[7] domainAvgDelay:max 0.04444140107001785
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[7] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[8] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[8] tileId 8
+par LEOConstellation.domCtrl[8] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[8] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[8] kClusters 5
+par LEOConstellation.domCtrl[8] useTiles true
+scalar LEOConstellation.domCtrl[8] tileId 8
+scalar LEOConstellation.domCtrl[8] satsAttached 10
+scalar LEOConstellation.domCtrl[8] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[8] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[8] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[8] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[8] domainQueueLen:mean 2.518300345142456
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[8] domainQueueLen:max 2.9777820225184164
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[8] domainAvgLoss:mean 0.006039783659654634
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[8] domainAvgLoss:max 0.006661587492604938
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[8] domainAvgDelay:mean 0.03339878646518293
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[8] domainAvgDelay:max 0.04068306046191974
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[8] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.domCtrl[9] typename "\"leohybrid.DomainController\""
+par LEOConstellation.domCtrl[9] tileId 9
+par LEOConstellation.domCtrl[9] kMeansInterval 300s
+attr unit s
+par LEOConstellation.domCtrl[9] reportInterval 30s
+attr unit s
+par LEOConstellation.domCtrl[9] kClusters 5
+par LEOConstellation.domCtrl[9] useTiles true
+scalar LEOConstellation.domCtrl[9] tileId 9
+scalar LEOConstellation.domCtrl[9] satsAttached 10
+scalar LEOConstellation.domCtrl[9] migrationsApplied:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations applied from GEO, count"
+scalar LEOConstellation.domCtrl[9] ctrlAssignments:count 60
+attr interpolationmode none
+attr recordingmode count
+attr title "controller assignments issued, count"
+scalar LEOConstellation.domCtrl[9] kmeansRuns:count 12
+attr recordingmode count
+attr title "k-means executions, count"
+scalar LEOConstellation.domCtrl[9] activeSats:mean 10
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "satellites reporting in window, mean"
+scalar LEOConstellation.domCtrl[9] domainQueueLen:mean 2.5238333484450575
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average queue length, mean"
+scalar LEOConstellation.domCtrl[9] domainQueueLen:max 3.0851457531098276
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average queue length, max"
+scalar LEOConstellation.domCtrl[9] domainAvgLoss:mean 0.006000566897976063
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average packet loss, mean"
+scalar LEOConstellation.domCtrl[9] domainAvgLoss:max 0.0064561365799403305
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average packet loss, max"
+scalar LEOConstellation.domCtrl[9] domainAvgDelay:mean 0.033606557204765485
+attr interpolationmode linear
+attr recordingmode mean
+attr title "domain average delay, mean"
+attr unit s
+scalar LEOConstellation.domCtrl[9] domainAvgDelay:max 0.04235259861657337
+attr interpolationmode linear
+attr recordingmode max
+attr title "domain average delay, max"
+attr unit s
+scalar LEOConstellation.domCtrl[9] reportsReceived:count 7200
+attr recordingmode count
+attr title "metric reports received, count"
+par LEOConstellation.geo typename "\"leohybrid.GeoController\""
+par LEOConstellation.geo reassessInterval 60s
+attr unit s
+par LEOConstellation.geo cooldownBase 120s
+attr unit s
+par LEOConstellation.geo delayThreshold 0.05s
+attr unit s
+par LEOConstellation.geo lossThreshold 0.015
+scalar LEOConstellation.geo totalMigrations 0
+scalar LEOConstellation.geo domainsKnown 10
+scalar LEOConstellation.geo migrationBlocked:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "migrations suppressed by cooldown, count"
+scalar LEOConstellation.geo migration:count 0
+attr interpolationmode none
+attr recordingmode count
+attr title "controller migrations triggered, count"
+scalar LEOConstellation.geo domainsOverThreshold:mean 0
+attr interpolationmode sample-hold
+attr recordingmode mean
+attr title "domains exceeding SLA, mean"
+scalar LEOConstellation.geo domainsOverThreshold:max 0
+attr interpolationmode sample-hold
+attr recordingmode max
+attr title "domains exceeding SLA, max"
+scalar LEOConstellation.geo worstDomainDelay:mean 0.03611555294969083
+attr interpolationmode linear
+attr recordingmode mean
+attr title "worst domain average delay, mean"
+attr unit s
+scalar LEOConstellation.geo worstDomainDelay:max 0.040465538783881275
+attr interpolationmode linear
+attr recordingmode max
+attr title "worst domain average delay, max"
+attr unit s
+scalar LEOConstellation.geo globalAvgLoss:mean 0.006043305038687594
+attr interpolationmode linear
+attr recordingmode mean
+attr title "constellation-wide average loss, mean"
+scalar LEOConstellation.geo globalAvgLoss:max 0.006154685056349865
+attr interpolationmode linear
+attr recordingmode max
+attr title "constellation-wide average loss, max"
+scalar LEOConstellation.geo globalAvgDelay:mean 0.033518921866059405
+attr interpolationmode linear
+attr recordingmode mean
+attr title "constellation-wide average delay, mean"
+attr unit s
+scalar LEOConstellation.geo globalAvgDelay:max 0.03466904800755746
+attr interpolationmode linear
+attr recordingmode max
+attr title "constellation-wide average delay, max"
+attr unit s
+scalar LEOConstellation.geo domainReports:count 1200
+attr recordingmode count
+attr title "aggregated reports from domains, count"
+par LEOConstellation typename "\"leohybrid.LEOConstellation\""
+par LEOConstellation planes 5
+par LEOConstellation satsPerPlane 20
+par LEOConstellation numTiles 10
+
