@@ -1,0 +1,36 @@
+# ---- OMNeT++ build artifacts ----
+/out/
+*.o
+*.d
+Makefile
+# generated from .msg / .ned (regenerated on build)
+*_m.cc
+*_m.h
+*_n.cc
+
+# ---- compiled binaries ----
+/leoHybrid
+/leoHybrid.exe
+/leoHybrid_dbg
+/leoHybrid_dbg.exe
+src/leoHybrid
+src/leoHybrid.exe
+src/leoHybrid_dbg
+src/leoHybrid_dbg.exe
+
+# ---- simulation output ----
+simulations/results/*.sca
+simulations/results/*.vec
+simulations/results/*.vci
+simulations/figures/
+simulations/results/all.csv
+
+# ---- Eclipse / IDE local state (never commit these) ----
+.metadata/
+.settings/
+.cproject
+*.launch
+
+# ---- OS cruft ----
+.DS_Store
+Thumbs.db
